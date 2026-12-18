@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Communication Through Sensors</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #171717; font-family: Arial, Helvetica, sans-serif; line-height: 1.65; }
+main { max-width: 1000px; margin: auto; padding: 72px 32px; }
+header { margin-bottom: 64px; }
+.eyebrow { font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #666; }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; letter-spacing: -.045em; margin: 18px 0 24px; }
+h2 { font-size: 24px; letter-spacing: -.025em; margin: 0 0 24px; }
+h3 { font-size: 17px; margin: 16px 0 8px; }
+p { max-width: 720px; margin: 12px 0; }
+section { border-top: 1px solid #ddd; padding: 32px 0 48px; }
+figure { margin: 0; min-width: 0; }
+img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 14px; color: #555; margin-top: 16px; }
+.video { aspect-ratio: 16 / 9; background: #171717; color: #fff; display: grid; place-items: center; text-align: center; }
+.video iframe { width: 100%; height: 100%; border: 0; }
+.codes { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; margin-top: 28px; }
+.analog { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: start; }
+.path { font-size: 13px; color: #555; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #ddd; padding-top: 20px; }
+@media(max-width: 700px) { main { padding: 40px 20px; } .codes, .analog { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="eyebrow">Physical Computing / Project Documentation</div>
+<h1>Communication<br>Through Sensors</h1>
+<p>This project explores how two people can communicate remotely through physical signals. Using Arduino and Adafruit IO, muscle activity and distance are translated into vibration and light, creating a form of non-verbal communication.</p>
+</header>
+<section>
+<h2>01 — Project Demonstration</h2>
+<div class="video"><iframe src="https://www.youtube.com/embed/gXvyu8UlsBE" title="Project Demonstration" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<p><a href="https://youtu.be/gXvyu8UlsBE" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+</section>
+<section>
+<h2>02 — Communication Diagram</h2>
+<figure><img src="diagram.png" alt="Two-way communication between muscle and distance sensors, light and vibration."><figcaption>Muscle activity from one person triggers vibration for the other, while distance detected on the other side controls the light.</figcaption></figure>
+</section>
+<section>
+<h2>03 — Adafruit IO: Data Exchange</h2>
+<p>Adafruit IO acts as a bridge between the two Arduino devices, allowing them to send and receive sensor data remotely through individual feeds.</p>
+<h3>Creating a New Feed</h3>
+<figure><img src="addnewfeed.png" alt="Creating a new feed in Adafruit IO"><figcaption>A new feed is created in Adafruit IO to store and exchange sensor data between the two devices.</figcaption></figure>
+<h3>Sending and Receiving Data</h3>
+<div class="codes"><figure><img src="feed1.png" alt="Adafruit IO feed 1"></figure><figure><img src="feed2.png" alt="Adafruit IO feed 2"></figure></div>
+<p>Each Arduino publishes its own sensor values to a feed and subscribes to the other person's feed. This allows both devices to exchange data and respond to each other's physical actions.</p>
+</section>
+<section>
+<h2>04 — Arduino Code</h2>
+<p>The Arduino sketch consists of two files that establish a network connection and enable data exchange between the devices.</p>
+<div class="codes">
+<figure><img src="code1.png" alt="Configuration header with credentials redacted"><h3>config.h</h3><div class="eyebrow">Configuration Header File</div><p>This file contains the Wi-Fi and Adafruit IO settings needed to connect the Arduino to the online platform.</p></figure>
+<figure><img src="code2.png" alt="Main Arduino sketch for sending and receiving sensor data"><h3>sketch_oct30a.ino</h3><div class="eyebrow">Main Arduino Sketch</div><p>This file reads analog sensor values, publishes them to Adafruit IO, and receives data from another user's feed.</p></figure>
+</div>
+</section>
+<section>
+<h2>05 — Analog Input Example</h2>
+<div class="analog"><figure><img src="analogin.png" alt="Arduino IDE examples menu showing adafruitio_08_analog_in"></figure><div><h3>Finding the Example</h3><p class="path">File → Examples → Adafruit IO Arduino → adafruitio_08_analog_in</p><p>The Analog Input example provided a starting point for reading sensor values through an analog pin and publishing them to Adafruit IO. I adapted this example to exchange sensor data between two users.</p></div></div>
+</section>
+<footer class="eyebrow">Arduino / Adafruit IO</footer>
+</main>
+</body>
+</html>
