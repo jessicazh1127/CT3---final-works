@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#eeece4"><title>Before You Smooth It Away</title>
+<!-- One HTML file: Ritual, Traces and Documentation. Keep documentation/*.png beside this file. --><style>
+:root{--paper:#eeece4;--ink:#303b32;--sage:#68725f;--muted:#74796d;--line:#c9ccbe;--soft:#e2e3d8;--accent:#9e7055;--error:#a14131;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 var(--sans);-webkit-font-smoothing:antialiased}button,input,textarea,select{font:inherit;color:inherit}button,a,input,textarea{ -webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}a{color:inherit}button:disabled{opacity:.5;cursor:wait}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--sage);outline-offset:6px}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--sage);outline-offset:3px}.site-header{display:flex;align-items:center;justify-content:space-between;margin:0 5vw;padding:30px 0;border-bottom:1px solid var(--line);gap:25px}.brand{font:10px/1.6 var(--sans);letter-spacing:2px;text-decoration:none}.brand span{color:var(--muted);letter-spacing:1.1px}nav{display:flex;gap:30px}.nav-item{background:none;border:0;padding:8px 0;font-size:12px;color:var(--muted)}.nav-item.active{color:var(--ink);box-shadow:0 1px 0 var(--ink)}#record-count{font-size:9px;vertical-align:super;margin-left:3px}.edition{font-size:8px;letter-spacing:1.6px;color:var(--muted)}main{max-width:1440px;margin:auto;padding:0 5vw}.page[hidden]{display:none!important}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3vw;padding:70px 0 60px;min-height:680px}.eyebrow{font:9px/1.6 var(--sans);letter-spacing:2.2px;text-transform:uppercase;color:var(--sage);margin:0 0 30px}h1,h2,h3,p{margin-top:0}h1{font:normal clamp(64px,7.8vw,116px)/.97 var(--serif);letter-spacing:-5px;margin-bottom:30px}em{font-weight:normal;color:var(--sage)}.lead{max-width:355px;font:15px/1.85 var(--sans);color:var(--muted)}.begin-link{display:inline-flex;gap:60px;align-items:center;font:12px var(--sans);text-decoration:none;border-bottom:1px solid var(--line);padding:15px 0;margin-top:10px}.begin-link span{font-size:22px}.hero-art{position:relative;align-self:center}.sand-art{width:100%;display:block;transform:rotate(-5deg)}.art-caption{display:flex;justify-content:space-between;color:var(--muted);font-size:8px;letter-spacing:1px;margin:0 25px}.ritual-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:35px;padding:35px 0 45px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.ritual-step .step-number{display:block;font:italic 19px var(--serif);color:var(--sage);margin-bottom:18px}.ritual-step h3{font:normal 20px var(--serif);margin-bottom:12px}.ritual-step p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}.workspace{display:grid;grid-template-columns:.8fr 1.2fr;gap:12%;padding:100px 0 120px}.workspace-intro h2,.journal-heading h2,.about-page>h2{font:normal clamp(48px,6vw,78px)/1.05 var(--serif);letter-spacing:-2px;margin:0 0 28px}.workspace-intro>p:not(.eyebrow){max-width:290px;font-size:13px;line-height:1.9;color:var(--muted)}.small-note{display:flex;gap:14px;align-items:center;margin-top:40px;color:var(--muted);font:italic 14px/1.6 var(--serif)}.small-note p{margin:0}.small-dot{display:block;width:7px;height:7px;border-radius:50%;background:var(--sage)}.model-state{font-size:11px;line-height:1.7;margin-top:38px;max-width:300px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}fieldset{border:0;padding:0;margin:0 0 32px;min-width:0}legend{font-size:12px;margin-bottom:14px;padding:0}legend>span{font:italic 16px var(--serif);color:var(--sage);margin-right:12px}.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.choice{position:relative;display:block;cursor:pointer}.choice input{position:absolute;opacity:0;pointer-events:none}.choice-content{display:flex;flex-direction:column;justify-content:center;min-height:90px;padding:15px;border:1px solid var(--line);transition:background .2s,border-color .2s}.choice input:checked+.choice-content{background:var(--soft);border-color:var(--sage)}.choice input:focus-visible+.choice-content{outline:2px solid var(--sage);outline-offset:2px}.choice-name{font:17px var(--serif)}.choice-description{font-size:10px;color:var(--muted);line-height:1.5;margin-top:8px}.field{margin-bottom:32px}.field>label,.photo-field>label{display:block;font-size:12px;margin-bottom:8px}input[type=text],input:not([type]),textarea{border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;padding:10px 0;width:100%;font:20px/1.5 var(--serif)}input::placeholder,textarea::placeholder{color:#9a9d90}.suggestions{display:flex;flex-wrap:wrap;gap:8px;margin-top:11px}.suggestions button{border:0;background:none;color:var(--sage);font-size:10px;padding:2px 5px 2px 0}.suggestions button:hover{text-decoration:underline}.photo-field{margin-top:28px}.photo-field label span{font-size:10px;color:var(--muted);margin-left:8px}.photo-field input{font-size:10px;max-width:100%}.photo-field input::file-selector-button{background:none;border:1px solid var(--line);padding:8px 12px;color:var(--muted);margin-right:10px}.photo-field small{display:block;font-size:10px;color:var(--muted);line-height:1.6;margin-top:10px}#photo-preview{margin-top:15px}#photo-img{display:block;max-width:180px;max-height:140px;object-fit:cover;margin-bottom:6px}.receive-row{display:flex;align-items:center;gap:28px;margin-top:34px}.receive-row p{font:italic 17px var(--serif);margin-bottom:8px}.hold-button{width:116px;height:116px;flex-shrink:0;border-radius:50%;border:1px solid var(--sage);background:conic-gradient(var(--soft) calc(var(--progress,0)*360deg),transparent 0);display:grid;place-items:center;touch-action:none;user-select:none}.hold-inner{display:grid;place-content:center;width:100px;height:100px;border:1px solid var(--line);border-radius:50%;font:18px/1.4 var(--serif)}.hold-inner i{font-size:12px;color:var(--sage)}.text-button{border:0;background:none;padding:5px 0;font-size:11px;color:var(--sage);text-decoration:underline;text-underline-offset:5px}.text-button:hover{color:var(--ink)}.message{font-size:12px;color:var(--error);line-height:1.8;min-height:20px;margin-top:18px}.primary-button{display:inline-block;border:1px solid var(--ink);background:var(--ink);color:var(--paper);padding:13px 20px;font-size:11px;letter-spacing:.3px}.primary-button:hover{background:var(--sage);border-color:var(--sage)}.reading-page{max-width:880px;margin:90px auto 120px;text-align:center}.reading-page .eyebrow{margin-bottom:8px}.reading-date{font-size:10px;color:var(--muted)}.small-orbit{width:68px;height:68px;border:1px solid var(--line);border-radius:50%;margin:42px auto;position:relative}.small-orbit:after{content:'';position:absolute;width:30px;height:30px;border-radius:50%;background:var(--sage);top:8px;left:16px}.reading-sentence{font:normal clamp(32px,4.3vw,57px)/1.4 var(--serif);letter-spacing:-1px;margin:35px 0}.after-reading{margin:38px 0;font-size:12px;color:var(--muted)}.after-reading p:first-child{font:italic 20px var(--serif);color:var(--sage)}.reading-buttons{display:flex;justify-content:center;gap:25px;align-items:center;flex-wrap:wrap}.source-detail{text-align:left;max-width:610px;margin:50px auto 0;border-top:1px solid var(--line);padding-top:18px}summary{font-size:11px;color:var(--sage);cursor:pointer}details p{font-size:12px;line-height:1.9}.source-detail blockquote{font:italic 20px/1.7 var(--serif);margin:25px 0 12px}.source-detail cite{font-size:11px;font-style:normal}.muted{color:var(--muted);font-size:11px}.journal-page{padding:75px 0 100px}.journal-heading{display:flex;justify-content:space-between;align-items:center;gap:30px}.journal-heading>div>p:not(.eyebrow){font-size:13px;color:var(--muted)}.journal-heading .text-button{display:block;margin-top:15px}.documentation-counts{display:flex;gap:40px;border-block:1px solid var(--line);padding:20px 0;margin-top:35px;font-size:10px;color:var(--muted);flex-wrap:wrap}.documentation-counts b{display:block;font:26px var(--serif);color:var(--ink);margin-bottom:4px}.journal-entry{padding:35px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:170px 1fr;gap:50px;scroll-margin-top:30px}.entry-meta{font-size:10px;color:var(--muted)}.entry-meta p{margin-bottom:8px}.entry-photo{width:100%;max-height:180px;object-fit:cover;margin:10px 0}.entry-quote{font:normal 29px/1.5 var(--serif);margin-bottom:25px}.entry-body label{display:block;font-size:11px;margin:20px 0 6px}.entry-body textarea{font:14px/1.8 var(--sans);min-height:64px;resize:vertical}.entry-body select{border:1px solid var(--line);background:transparent;padding:8px;font-size:12px;max-width:100%}.entry-body details{margin-top:22px}.entry-body pre{white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.8 monospace;color:var(--muted);max-height:380px;overflow:auto}.empty-state{padding:70px 0;font:italic 24px/1.6 var(--serif);color:var(--sage)}.about-page{padding:80px 0 120px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%;margin-top:50px}.about-grid p{font-size:14px;line-height:1.95;color:var(--muted)}.about-grid h3{font:normal 25px var(--serif);margin-top:35px}.about-grid h3:first-child{margin-top:0}.about-grid ul{padding-left:18px;font-size:12px;line-height:2;color:var(--muted)}#technical-status{white-space:pre-wrap;overflow-wrap:anywhere;font:11px/1.8 monospace}.about-grid details{border-top:1px solid var(--line);padding-top:20px;margin-top:30px}footer{border-top:1px solid var(--line);padding:25px 5vw;display:flex;justify-content:space-between;gap:15px;font-size:8px;letter-spacing:1.6px;color:var(--muted)}dialog{max-width:560px;width:90vw;border:1px solid var(--line);padding:40px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#26322966}dialog form{position:relative}dialog h2{font:36px var(--serif)}dialog label{display:block;font-size:12px;margin:15px 0 5px}dialog input,dialog textarea{font:15px/1.5 var(--sans)!important;resize:vertical}dialog .primary-button{margin-top:25px}.dialog-close{position:absolute;right:-15px;top:-25px;background:none;border:0;font-size:27px;color:var(--muted)}body.busy .small-orbit:after{animation:breathe 2s ease-in-out infinite}@keyframes breathe{50%{opacity:.4;transform:scale(.8)}}@media(min-width:1600px){main{padding:0 70px}}@media(max-width:900px){.edition{display:none}.hero{min-height:unset;padding-top:55px;gap:0}.hero-art{margin-right:-20px}h1{font-size:76px}.workspace{gap:8%}.ritual-steps{gap:20px}.choice-content{padding:12px}.choice-name{font-size:16px}}@media(max-width:650px){.site-header{padding:22px 0;gap:12px}.brand{font-size:8px;letter-spacing:1px}.brand span{letter-spacing:.4px}nav{gap:16px}.nav-item{font-size:10px}.hero{grid-template-columns:1fr;padding-top:45px;padding-bottom:30px}.hero-copy{position:relative;z-index:1}h1{font-size:76px;letter-spacing:-3px}.lead{max-width:330px;font-size:13px}.hero-art{width:85%;margin:-5px auto 0}.art-caption{font-size:7px;margin:0 10px}.ritual-steps{grid-template-columns:1fr 1fr;gap:25px;padding:30px 0}.ritual-step h3{font-size:19px}.workspace{grid-template-columns:1fr;gap:35px;padding:55px 0 70px}.workspace-intro h2{font-size:54px}.workspace-intro>p:not(.eyebrow){max-width:100%}.small-note{margin-top:20px}.model-state{margin-top:20px;max-width:100%}.choices{gap:6px}.choice-content{min-height:85px;padding:11px 9px}.choice-name{font-size:16px}.choice-description{font-size:9px}.reading-page{margin:60px auto 80px}.reading-sentence{font-size:34px}.reading-buttons{gap:18px}.journal-page{padding-top:50px}.journal-heading{display:block}.journal-heading h2{font-size:56px}.journal-heading>div:last-child{margin-top:30px}.documentation-counts{gap:24px}.journal-entry{grid-template-columns:1fr;gap:12px}.entry-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.entry-meta p{margin:0}.entry-photo{max-width:130px;max-height:100px}.entry-quote{font-size:26px}.about-page{padding-top:55px}.about-grid{grid-template-columns:1fr;gap:25px}.about-page>h2{font-size:51px}footer{font-size:7px;letter-spacing:1px}dialog{padding:28px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Equal material tiles with aligned titles. */
+.materials{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.materials .choice{min-width:0}.materials .choice-content{height:88px;min-height:88px;padding:12px 8px;align-items:center;text-align:center}.materials .choice-name{width:100%;line-height:1.25;font-size:16px}
+
+nav a.nav-item{text-decoration:none;display:inline-block}
+
+/* Diary entries keep the material image and its reply together. */
+.journal-entry .entry-body>.entry-photo{display:block;width:100%;max-width:600px;max-height:none;object-fit:contain;margin:0 0 24px}.diary-letter{font:italic 18px/1.6 var(--serif);color:var(--sage);margin-bottom:25px}.diary-reply{margin-bottom:10px}.journal-entry .entry-quote{max-width:660px;margin-bottom:0}
+
+.journal-entry{border-bottom:0;padding-bottom:0}.entry-actions{grid-column:1/-1;border-top:1px solid var(--line);padding:10px 0 0;margin-top:15px;display:flex;justify-content:flex-end}.delete-trace{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border:0;background:transparent;color:var(--muted);border-radius:50%}.delete-trace:hover{color:var(--error);background:var(--soft)}.trace-undo{display:flex;align-items:center;gap:20px;font-size:12px;color:var(--muted);padding:15px 0}.trace-undo[hidden]{display:none!important}
+
+.process{max-width:1000px;margin:auto;padding:65px 5vw 100px}.process h1{font-size:clamp(48px,7vw,80px);line-height:1.05;letter-spacing:-3px}.process h2{font:normal 31px Georgia,serif;margin:55px 0 20px}.process p,.process li{font-size:14px;line-height:1.9;color:var(--muted)}.process table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.8}.process th,.process td{border-bottom:1px solid var(--line);padding:13px 12px;text-align:left;vertical-align:top}.process th{font-weight:normal;color:var(--sage);text-transform:uppercase;letter-spacing:1px;font-size:10px}.process pre{font:11px/1.8 monospace;white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid var(--line);padding:20px}.metrics{display:flex;gap:35px;flex-wrap:wrap;border-block:1px solid var(--line);padding:22px 0;margin:35px 0}.metrics b{font:30px Georgia,serif;display:block}.metrics span{font-size:10px;color:var(--muted)}canvas{width:100%;height:270px}.legend{display:flex;gap:25px;font-size:11px}.legend span:before{content:'';width:16px;height:2px;display:inline-block;vertical-align:middle;background:#68725f;margin-right:7px}.legend span+span:before{background:#b08267}.process .notice{border-left:2px solid var(--sage);padding-left:18px;font-style:italic}.process a{overflow-wrap:anywhere}@media(max-width:600px){.process td,.process th{padding:10px 5px}.process table{font-size:10px}}.retro-records{display:grid;gap:36px;margin-top:28px}.retro-record{margin:0}.retro-record figcaption{font:11px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--sage);margin-bottom:12px}.retro-image-placeholder{aspect-ratio:4/3;border:1px solid var(--line);background:var(--soft);display:grid;place-items:center;color:var(--muted);font:12px Arial,sans-serif}.retro-record img{display:block;width:100%;height:auto}.retro-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.retro-pair img{width:100%;height:auto;display:block}@media(max-width:600px){.retro-pair{gap:8px}}
+</style></head>
+<body>
+<header class="site-header"><a class="brand" href="#ritual" aria-label="Return to the ritual">A CORRESPONDENCE<br><span>BETWEEN TWO SELVES</span></a><nav aria-label="Main navigation"><button class="nav-item active" data-page="ritual">The ritual</button><button class="nav-item" data-page="journal">The traces <span id="record-count">00</span></button><button class="nav-item" data-page="documentation">Documentation</button></nav><span class="edition">NO. 01 — AN ONGOING EXCHANGE</span></header>
+<main>
+<section id="ritual" class="page">
+<div class="hero"><div class="hero-copy"><p class="eyebrow">A diary between my waking and sleeping selves</p><h1 id="project-title">Before you<br>smooth it<br><em>away.</em></h1><p class="lead" id="project-opening"></p><a class="begin-link" href="#make-reading">Stay with a trace <span>↘</span></a></div>
+<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 620 620" class="sand-art"><defs><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".14"/></feComponentTransfer></filter><filter id="stone-shadow"><feGaussianBlur stdDeviation="8"/></filter><radialGradient id="stone" cx="30%" cy="25%"><stop offset="0" stop-color="#afb3a6"/><stop offset=".65" stop-color="#818878"/><stop offset="1" stop-color="#596451"/></radialGradient></defs><path d="M123 91C229 46 437 50 503 139C579 242 550 430 463 514C370 603 162 561 91 462C25 369 37 178 123 91Z" fill="#d5c5ae"/><path d="M123 91C229 46 437 50 503 139C579 242 550 430 463 514C370 603 162 561 91 462C25 369 37 178 123 91Z" filter="url(#grain)" opacity=".9"/><g fill="none" stroke="#9b8871" stroke-width="1.5" opacity=".65"><path d="M116 164C204 112 330 105 423 159S511 311 468 385S290 439 241 494"/><path d="M109 181C202 127 327 122 413 176S491 312 451 373S281 425 229 486"/><path d="M103 198C194 143 322 139 402 193S472 309 434 360S273 411 217 477"/><path d="M99 216C193 160 317 155 392 210S453 307 417 348S267 399 206 466"/><path d="M99 234C189 179 312 170 381 228S434 303 400 337S259 388 195 455"/><path d="M98 252C183 195 306 186 369 245S413 301 383 325S251 376 186 443"/><path d="M99 271C181 214 300 202 355 262S392 299 366 314S243 365 178 431"/></g><ellipse cx="316" cy="300" rx="66" ry="28" fill="#5e5140" opacity=".22" filter="url(#stone-shadow)" transform="rotate(-19 316 300)"/><path d="M272 239C294 220 333 224 354 248C376 275 358 307 333 324C309 340 277 329 260 308C244 286 249 258 272 239Z" fill="url(#stone)"/><path d="M270 246Q298 228 331 247" fill="none" stroke="#c4c8b7" stroke-width="1" opacity=".45"/><circle cx="458" cy="170" r="3" fill="#77634d"/><circle cx="151" cy="374" r="2" fill="#77634d"/></svg><div class="art-caption"><span>01 / AN IMPRESSION</span><span>THE MATERIAL HOLDS A MOMENT.</span></div></div></div>
+<div class="ritual-steps" id="ritual-steps"></div>
+<section class="workspace" id="make-reading" aria-labelledby="workspace-title"><div class="workspace-intro"><p class="eyebrow">Read what she might have left</p><h2 id="workspace-title">A place to<br><em>begin.</em></h2><p>Look at the folds she left in the bedsheet, or the marks your hands made in the coffee grounds. Stay with one shape, as if it were a small message.</p><div class="small-note"><span class="small-dot"></span><p>Find a letter in her traces.<br>Let that be the beginning.</p></div></div>
+<form id="reading-form" class="reading-form"><fieldset><legend><span>01</span> What is holding your trace?</legend><div class="choices materials" id="materials"></div></fieldset><div class="field"><label for="trace-date">When was this trace left?</label><input type="date" id="trace-date" required><p class="muted">Choose today or an earlier date.</p></div><div class="field"><label for="image-word" id="input-label">What English letter do you see?</label><input id="image-word" name="letter" maxlength="1" pattern="[A-Za-z]" autocomplete="off" required aria-describedby="letter-note"><p class="muted" id="letter-note">Enter one letter, A–Z. Your sentence will begin with it.</p></div><div class="field"><label for="trace-photo">Upload a photograph of your trace</label><input type="file" id="trace-photo" accept="image/jpeg,image/png,image/webp" required><p class="muted">For your archive only. The photograph is not analysed or sent to the model.</p><img id="trace-preview" class="entry-photo" alt="Your selected trace photograph" hidden></div><div class="receive-row"><button type="button" id="hold-button" class="hold-button" aria-label="Hold for three seconds to receive a sentence"><span class="hold-inner">Hold<br><i>to receive</i></span></button><div><p>Stay for one slow breath.</p><button type="submit" class="text-button" id="receive-button">Or receive with one click ↗</button></div></div><p id="error" class="message" role="status" aria-live="polite"></p></form></section>
+</section>
+<section id="reading" class="page reading-page" hidden><p class="eyebrow" id="reading-context"></p><p class="reading-date" id="reading-date"></p><div class="small-orbit" aria-hidden="true"></div><h2 class="reading-sentence" id="reading-sentence"></h2><p id="excerpt-note" class="muted" hidden></p><div class="after-reading"><p>A possible message from her.</p><p>One more page in our shared diary.</p></div><div class="reading-buttons"><button class="text-button" id="another-button">Receive another sentence</button></div><details class="source-detail" hidden><summary>Source</summary><div id="source-info"></div></details><p class="message" id="reading-save-note" role="status"></p></section>
+<section id="journal" class="page journal-page" hidden><div class="journal-heading"><div><p class="eyebrow">A diary between us</p><h2>What she<br><em>leaves me.</em></h2></div><div><p>Her traces, the letters I find, and the words I read back.<br>Our exchanges, kept by date.</p><button class="text-button" id="past-button">Add an earlier trace</button></div></div><p class="message" id="journal-message" role="status"></p><div class="trace-undo" id="trace-undo" role="status" hidden><span id="trace-undo-message"></span><button class="text-button" type="button" id="undo-delete">Undo</button></div><div id="journal-entries"></div></section>
+
+<section id="documentation" class="page process" hidden>
+<p class="eyebrow">Documentation</p>
+<h1>Before you<br>smooth it<br><em>away.</em></h1>
+<p>I am trying to communicate with my sleeping self. We share a body, but rarely meet. I look at the folds of a bedsheet and the marks in coffee grounds as messages she might have left. This project becomes a diary between the two of us, written through traces rather than ordinary words.</p>
+<h2>How it works</h2>
+<p>I find one letter in a physical trace, photograph it, and record its date. My own trained model continues from that letter, offering a possible reply. The image, letter and sentence stay together in The Traces—a diary of these small exchanges.</p>
+<h2>Text selection</h2>
+<p>The model learns from 21 English-language works: literary prose by Virginia Woolf, Dorothy Richardson and Katherine Mansfield, alongside writings about dreams and the unconscious by Freud, Jung, Bergson and others. These texts bring together everyday sensations, inner thoughts and dream imagery. A source passage containing a word beginning with the chosen letter provides context; my own trained model generates the continuation.</p>
+<h2>Five days ritual record</h2>
+<div class="retro-records" aria-label="Five daily records">
+<figure class="retro-record" id="day-1"><figcaption>Day 01</figcaption><div class="retro-pair"><img src="documentation/1.png" alt="Day 1 — first record" loading="lazy"><img src="documentation/1-1.png" alt="Day 1 — second record" loading="lazy"></div></figure>
+<figure class="retro-record" id="day-2"><figcaption>Day 02</figcaption><div class="retro-pair"><img src="documentation/2.png" alt="Day 2 — first record" loading="lazy"><img src="documentation/2-1.png" alt="Day 2 — second record" loading="lazy"></div></figure>
+<figure class="retro-record" id="day-3"><figcaption>Day 03</figcaption><div class="retro-pair"><img src="documentation/3.png" alt="Day 3 — first record" loading="lazy"><img src="documentation/3-1.png" alt="Day 3 — second record" loading="lazy"></div></figure>
+<figure class="retro-record" id="day-4"><figcaption>Day 04</figcaption><div class="retro-pair"><img src="documentation/4.png" alt="Day 4 — first record" loading="lazy"><img src="documentation/4-1.png" alt="Day 4 — second record" loading="lazy"></div></figure>
+<figure class="retro-record" id="day-5"><figcaption>Day 05</figcaption><div class="retro-pair"><img src="documentation/5.png" alt="Day 5 — first record" loading="lazy"><img src="documentation/5-1.png" alt="Day 5 — second record" loading="lazy"></div></figure>
+</div>
+</section>
+</main>
+<footer><span id="footer-title">BEFORE YOU SMOOTH IT AWAY</span><span>NOTICE · READ · KEEP</span></footer>
+
+<dialog id="past-dialog"><form id="past-form"><button type="button" class="dialog-close" id="close-past-dialog" aria-label="Close">×</button><p class="eyebrow">An earlier exchange</p><h2>Keep a past trace.</h2><label for="past-date">Date of the trace</label><input type="date" id="past-date" required><label for="past-material">Material</label><select id="past-material"><option>Coffee grounds</option><option>Bedsheet</option><option>Other</option></select><label for="past-word">The letter you saw</label><input id="past-word" maxlength="1" pattern="[A-Za-z]" required><label for="past-sentence">The sentence you received</label><textarea id="past-sentence" required></textarea><button type="submit" class="primary-button">Keep this trace</button></form></dialog><script type="module">
+// All interface content is embedded in this file. No external AI service is used.
+const EMBEDDED_CONFIG = {
+  "title": "Before You Smooth It Away",
+  "subtitle": "A diary between my waking and sleeping selves.",
+  "opening": "I am trying to communicate with my sleeping self. We share a body, but rarely meet. In the folds of a bedsheet and the marks in coffee grounds, I look for messages she might have left—a diary between the two of us.",
+  "instructions": [
+    {
+      "title": "Notice what remains",
+      "text": "Before making the bed or smoothing the grounds, pause with a trace. Something moved here, without needing words."
+    },
+    {
+      "title": "Find her letter",
+      "text": "Look for one English letter in the shape. There is no right answer—this is how I begin to read what she might have left."
+    },
+    {
+      "title": "Keep this page",
+      "text": "Photograph the trace and give it a date. It can be from today or a moment I want to return to."
+    },
+    {
+      "title": "Read a possible reply",
+      "text": "Hold to receive a sentence beginning with the letter. Keep the image and words together, like another page of our shared diary."
+    }
+  ],
+  "materials": [
+    {
+      "id": "coffee",
+      "label": "Coffee grounds",
+      "detail": "A groove, a mound, a place left empty."
+    },
+    {
+      "id": "cloth",
+      "label": "Bedsheet",
+      "detail": "A fold or crease left by a body."
+    }
+  ],
+  "input_label": "What English letter do you see?",
+  "input_placeholder": "A"
+};
+// Optional URL for your OWN model's compatible Python backend; no trailing slash.
+const API_BASE = '';
+const readingFetch=(url,options)=>fetch(API_BASE.replace(/\/$/,'')+url,options);
+
+function localDate(date=new Date()) {
+  return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+}
+const normalizeSentence = value => String(value).toLowerCase().replace(/\s+/g,' ').trim();
+function loadRecords(storage,key) {
+  try {
+    const value=JSON.parse(storage.getItem(key)||'[]');
+    return Array.isArray(value)?value.filter(r=>r&&typeof r.id==='string'&&typeof r.sentence==='string'&&typeof r.date==='string'):[];
+  } catch {return [];}
+}
+function saveRecords(storage,key,records) {
+  try {storage.setItem(key,JSON.stringify(records));return true;}catch{return false;}
+}
+function documentationCounts(records) {
+  return {
+    days:new Set(records.filter(r=>r.role==='self').map(r=>r.date)).size,
+    classmates:new Set(records.filter(r=>r.role==='classmate'&&r.participant?.trim()).map(r=>r.participant.trim().toLowerCase())).size,
+    received:new Set(records.filter(r=>r.role==='received'&&r.reader?.trim()).map(r=>r.reader.trim().toLowerCase())).size
+  };
+}
+async function requestReading(fetcher,payload,records,onRetry=()=>{},attempts=4) {
+  for(let attempt=0;attempt<attempts;attempt++) {
+    const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),135000);
+    let res;
+    try {
+      res=await fetcher('/api/reading',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),signal:controller.signal});
+      const text=await res.text();
+      if(!text.trim())throw Error('The server returned no response. Check that this page was opened from the running local server.');
+      let data;try{data=JSON.parse(text);}catch{throw Error('The server returned an unexpected response. Please check the terminal.');}
+      if(!res.ok)throw Error(data.error||'The reading could not be completed.');
+      if(typeof data.sentence!=='string'||typeof data.raw!=='string'||!data.sentence.trim())throw Error('The model returned an incomplete reading.');
+      if(!records.some(r=>normalizeSentence(r.sentence)===normalizeSentence(data.sentence)))return data;
+      onRetry(attempt+1);
+    } catch(e) {
+      if(e.name==='AbortError')throw Error('The reading took too long. Please check the local server and try again.');
+      if(e instanceof TypeError)throw Error('The local voice is disconnected. Keep START.command running, then reopen http://127.0.0.1:8766 in Chrome or Safari and try again.');
+      throw e;
+    } finally {clearTimeout(timeout);}
+  }
+  throw Error('The model repeated earlier readings four times. Try a different trace or return in a moment.');
+}
+
+function chronologicalRecords(records) {
+  return [...records].sort((a,b)=>b.date.localeCompare(a.date)||String(b.createdAt||'').localeCompare(String(a.createdAt||'')));
+}
+
+const $=s=>document.querySelector(s);
+const TEST_SESSION=new URLSearchParams(location.search).get('test')==='1';
+const KEY='before-you-smooth-it-away-v1'+(TEST_SESSION?'-testing':'');
+let records=loadRecords(window.localStorage,KEY),cfg,active=null,busy=false,holdFrame=0,holdStart=0;
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
+const uuid=()=>crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(16).slice(2);
+function persist(){
+  const ok=saveRecords(window.localStorage,KEY,records);
+  const note=ok?'':'Your trace could not be saved in this browser. Keep a copy before leaving this page.';
+  $('#reading-save-note').textContent=note;$('#journal-message').textContent=note;updateCounts();return ok;
+}
+function updateCounts(){
+  $('#record-count').textContent=String(records.filter(record=>!record.deletedAt).length).padStart(2,'0');
+
+}
+function currentRoute(){
+  const name=location.hash.slice(1);
+  if(name==='make-reading')return 'ritual';
+  if(['ritual','journal','documentation'].includes(name))return name;
+  if(name==='reading')return active?'reading':'journal';
+  return new URLSearchParams(location.search).get('view')==='traces'?'journal':'ritual';
+}
+function show(page,navigate=true){
+  if(!['ritual','journal','documentation','reading'].includes(page))page='ritual';
+  document.querySelectorAll('.page').forEach(n=>n.hidden=n.id!==page);
+  document.querySelectorAll('[data-page]').forEach(n=>{
+    const selected=n.dataset.page===(page==='reading'?'ritual':page);
+    n.classList.toggle('active',selected);if(selected)n.setAttribute('aria-current','page');else n.removeAttribute('aria-current');
+  });
+  if(page==='journal')renderJournal();
+  if(navigate&&location.hash!=='#'+page)history.pushState({page},'','#'+page);
+  window.scrollTo(0,0);
+}
+function restoreRoute(){show(currentRoute(),false);if(location.hash==='#make-reading')$('#make-reading').scrollIntoView();}
+window.addEventListener('popstate',restoreRoute);
+window.addEventListener('hashchange',restoreRoute);
+document.querySelectorAll('[data-page]').forEach(n=>n.onclick=()=>show(n.dataset.page));
+$('.brand').onclick=e=>{e.preventDefault();show('ritual');};
+function choices(host,items,name){
+  host.replaceChildren();
+  items.forEach((item,i)=>{
+    const label=el('label','choice'),input=el('input'),body=el('span','choice-content');input.type='radio';input.name=name;input.value=item.id;input.checked=i===0;input.required=true;
+    body.append(el('span','choice-name',item.label));label.append(input,body);host.append(label);
+  });
+}
+async function jsonGet(url){
+  const response=await fetch(url,{cache:'no-store'}),text=await response.text();
+  let value;try{value=JSON.parse(text);}catch{throw Error('Open this page through the local Python server to connect its voice.');}
+  if(!response.ok)throw Error(value.error||'Could not load the project.');return value;
+}
+async function boot(){
+  updateCounts();
+  try{
+    cfg=EMBEDDED_CONFIG;
+    if(['localhost','127.0.0.1'].includes(location.hostname)){try{cfg=await jsonGet('/api/config');}catch{ /* Static preview uses embedded content. */ }}
+    if(!Array.isArray(cfg.materials)||!cfg.materials.length)throw Error('The ritual configuration has no materials.');
+    document.title=cfg.title;$('#project-title').replaceChildren(...titleLines(cfg.title));$('#project-opening').textContent=cfg.opening;$('#footer-title').textContent=cfg.title.toUpperCase();
+    $('#input-label').textContent=cfg.input_label;$('#image-word').placeholder=cfg.input_placeholder;
+    const steps=$('#ritual-steps');steps.replaceChildren();
+    cfg.instructions.forEach((step,i)=>{const item=el('div','ritual-step');item.append(el('span','step-number',String(i+1).padStart(2,'0')),el('h3',null,step.title),el('p',null,step.text));steps.append(item);});
+    choices($('#materials'),cfg.materials,'material');
+    $('#trace-date').value=localDate();$('#trace-date').max=localDate();
+  }catch(e){$('#error').textContent=e.message;}
+}
+function titleLines(title){
+  if(title==='Before You Smooth It Away')return [document.createTextNode('Before you'),el('br'),document.createTextNode('smooth it'),el('br'),el('em',null,'away.')];
+  return [document.createTextNode(title)];
+}
+function setBusy(value){busy=value;document.body.classList.toggle('busy',value);for(const selector of ['#hold-button','#receive-button','#another-button'])$(selector).disabled=value;}
+async function receive(){
+  if(busy)return;
+  if(!cfg){$('#error').textContent='The ritual has not connected yet. Refresh this page through the running local server.';return;}
+  if(!$('#reading-form').reportValidity())return;
+  if(!API_BASE&&(location.protocol==='file:'||location.hostname.endsWith('.github.io'))){$('#error').textContent='This page needs the project’s Python server to generate a sentence. GitHub Pages can display the diary and documentation, but cannot run the model.';return;}
+  const letter=$('#image-word').value.trim().toUpperCase();
+  if(!/^[A-Z]$/.test(letter)){$('#error').textContent='Enter one English letter, A–Z.';return;}
+  const material=document.querySelector('input[name=material]:checked')?.value,date=$('#trace-date').value,file=$('#trace-photo').files[0];
+  setBusy(true);$('#error').textContent='Staying with your trace…';
+  try{
+    const photo=await photoForJournal(file);
+    const data=await requestReading(readingFetch,{letter,material},records,()=>{$('#error').textContent='This sentence has appeared before. Listening for another…';});
+    const record={...data,id:uuid(),date,createdAt:new Date().toISOString(),photo,letter,role:TEST_SESSION?'test':'self',participant:'',reflection:'',belief:'',reply:'',laterEvent:'',laterBelief:''};
+    records.unshift(record);active=record;persist();displayReading(record);$('#error').textContent='';
+  }catch(e){$('#error').textContent=e.message;}finally{setBusy(false);}
+}
+$('#reading-form').onsubmit=e=>{e.preventDefault();receive();};
+function cancelHold(){cancelAnimationFrame(holdFrame);holdStart=0;$('#hold-button').style.setProperty('--progress',0);}
+function holdTick(now){if(!holdStart)holdStart=now;const progress=Math.min((now-holdStart)/3000,1);$('#hold-button').style.setProperty('--progress',progress);if(progress>=1){cancelHold();receive();}else holdFrame=requestAnimationFrame(holdTick);}
+$('#hold-button').onpointerdown=e=>{if(busy||e.button!==0)return;cancelHold();$('#hold-button').setPointerCapture(e.pointerId);holdFrame=requestAnimationFrame(holdTick);};
+for(const event of ['pointerup','pointercancel','lostpointercapture'])$('#hold-button').addEventListener(event,cancelHold);
+$('#hold-button').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();receive();}};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelHold();});
+$('#another-button').onclick=()=>{show('ritual');$('#make-reading').scrollIntoView({behavior:'smooth'});};
+function displayReading(record){
+  $('#reading-context').textContent=record.material+' / '+(record.letter||record.word);
+  $('#reading-date').textContent=record.date;
+  $('#reading-sentence').textContent=record.sentence;$('#excerpt-note').hidden=!record.excerpt;
+  $('#excerpt-note').textContent='An excerpt of the original continuation; the model did not reach a sentence ending.';
+  $('.source-detail').open=false;const host=$('#source-info');host.replaceChildren();const quote=el('blockquote',null,record.source.excerpt),cite=el('cite'),link=el('a',null,record.source.title+' — '+record.source.author);
+  link.href=record.source.url;link.target='_blank';link.rel='noopener';cite.append(link);host.append(quote,cite);
+  show('reading');
+}
+function renderJournal(){
+  updateCounts();const host=$('#journal-entries');host.replaceChildren();
+  updateUndo();
+  const visibleRecords=records.filter(record=>!record.deletedAt);
+  if(!visibleRecords.length){host.append(el('p','empty-state','Our diary begins with one trace.'));return;}
+  chronologicalRecords(visibleRecords).forEach(record=>{
+    const entry=el('article','journal-entry');entry.id='entry-'+record.id;
+    const meta=el('div','entry-meta'),body=el('div','entry-body');
+    meta.append(el('p','eyebrow',record.date),el('p',null,record.material||'Trace'));
+    if(record.photo){const img=el('img','entry-photo');img.src=record.photo;img.alt='A trace left in '+(record.material||'the material').toLowerCase();body.append(img);}
+    if(record.letter||record.word)body.append(el('p','diary-letter',(record.letter?'The letter I found: ':'What I found: ')+(record.letter||record.word)));
+    body.append(el('p','eyebrow diary-reply','A possible reply'),el('h3','entry-quote',record.sentence));
+    const actions=el('div','entry-actions'),remove=el('button','delete-trace');
+    remove.type='button';remove.title='Delete trace';remove.setAttribute('aria-label','Delete trace from '+record.date);
+    const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('width','18');svg.setAttribute('height','18');svg.setAttribute('fill','none');svg.setAttribute('stroke','currentColor');svg.setAttribute('stroke-width','1.4');svg.setAttribute('stroke-linecap','round');svg.setAttribute('stroke-linejoin','round');svg.setAttribute('aria-hidden','true');
+    const path=document.createElementNS('http://www.w3.org/2000/svg','path');path.setAttribute('d','M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 10v7M14 10v7');svg.append(path);remove.append(svg);
+    remove.onclick=()=>{record.deletedAt=new Date().toISOString();if(active?.id===record.id)active=null;persist();renderJournal();};
+    actions.append(remove);entry.append(meta,body,actions);host.append(entry);
+  });
+}
+function latestDeleted(){return records.filter(record=>record.deletedAt).sort((a,b)=>b.deletedAt.localeCompare(a.deletedAt))[0];}
+function updateUndo(){const record=latestDeleted();$('#trace-undo').hidden=!record;if(record)$('#trace-undo-message').textContent='Trace from '+record.date+' deleted.';}
+$('#undo-delete').onclick=()=>{const record=latestDeleted();if(!record)return;delete record.deletedAt;persist();renderJournal();};
+async function photoForJournal(file){
+  if(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>20*1024*1024)throw Error('Choose a JPG, PNG, or WebP smaller than 20 MB.');
+  const bitmap=await createImageBitmap(file),scale=Math.min(1,900/Math.max(bitmap.width,bitmap.height)),canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(bitmap.width*scale));canvas.height=Math.max(1,Math.round(bitmap.height*scale));canvas.getContext('2d').drawImage(bitmap,0,0,canvas.width,canvas.height);bitmap.close();return canvas.toDataURL('image/jpeg',.7);
+}
+boot().then(restoreRoute);
+
+
+$('#past-button').onclick=()=>{$('#past-date').value=localDate();$('#past-dialog').showModal();};
+$('#close-past-dialog').onclick=()=>$('#past-dialog').close();
+$('#past-form').onsubmit=e=>{
+  e.preventDefault();
+  records.unshift({id:uuid(),date:$('#past-date').value,createdAt:new Date().toISOString(),entryMethod:'manual',role:TEST_SESSION?'test':'self',material:$('#past-material').value,action:'Recorded',letter:$('#past-word').value.trim().toUpperCase(),word:$('#past-word').value.trim().toUpperCase(),sentence:$('#past-sentence').value.trim(),reflection:'',belief:'',reply:'',laterEvent:'',laterBelief:''});
+  persist();$('#past-dialog').close();$('#past-form').reset();renderJournal();
+};
+
+let previewURL=null;
+$('#image-word').oninput=()=>{$('#image-word').value=$('#image-word').value.replace(/[^a-z]/gi,'').slice(0,1).toUpperCase();};
+$('#trace-photo').onchange=()=>{
+  if(previewURL)URL.revokeObjectURL(previewURL);
+  const file=$('#trace-photo').files[0];$('#trace-preview').hidden=!file;
+  if(file){previewURL=URL.createObjectURL(file);$('#trace-preview').src=previewURL;}
+};
+
+</script>
+</body></html>
