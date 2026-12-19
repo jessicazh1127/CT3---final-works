@@ -1,0 +1,11 @@
+{
+  "model_type": "gpt-mini",
+  "n_layer": 6,
+  "n_head": 6,
+  "n_embd": 192,
+  "vocab_size": 235,
+  "block_size": 128,
+  "embd_pdrop": 0.1,
+  "resid_pdrop": 0.1,
+  "attn_pdrop": 0.1
+}
